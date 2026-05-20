@@ -41,14 +41,8 @@
       -webkit-font-smoothing: antialiased;
     }
 
-    /* ── LAYOUT ─────────────────────────────────────────────── */
-    #shell {
-      display: flex;
-      height: 100vh;
-      overflow: hidden;
-    }
+    #shell { display: flex; height: 100vh; overflow: hidden; }
 
-    /* ── SIDEBAR ────────────────────────────────────────────── */
     #sidebar {
       width: var(--sidebar-w);
       background: var(--bg);
@@ -59,156 +53,51 @@
       overflow-y: auto;
     }
 
-    #sidebar-header {
-      padding: 24px 20px 18px;
-      border-bottom: 1.5px solid var(--border);
-    }
-
-    #sidebar-header .logo {
-      font-size: 1.05rem;
-      font-weight: 700;
-      letter-spacing: -0.01em;
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
-
-    #sidebar-header .subtitle {
-      font-size: 0.75rem;
-      color: var(--ink-soft);
-      margin-top: 2px;
-      letter-spacing: 0.04em;
-      text-transform: uppercase;
-    }
+    #sidebar-header { padding: 24px 20px 18px; border-bottom: 1.5px solid var(--border); }
+    #sidebar-header .logo { font-size: 1.05rem; font-weight: 700; letter-spacing: -0.01em; display: flex; align-items: center; gap: 8px; }
+    #sidebar-header .subtitle { font-size: 0.75rem; color: var(--ink-soft); margin-top: 2px; letter-spacing: 0.04em; text-transform: uppercase; }
 
     nav { padding: 12px 10px; flex: 1; }
 
-    .nav-section-label {
-      font-size: 0.68rem;
-      font-weight: 700;
-      letter-spacing: .1em;
-      text-transform: uppercase;
-      color: var(--ink-muted);
-      padding: 10px 10px 4px;
-    }
+    .nav-section-label { font-size: 0.68rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--ink-muted); padding: 10px 10px 4px; }
 
     .nav-item {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      padding: 9px 10px;
-      border-radius: var(--radius);
-      cursor: pointer;
-      font-size: 0.9rem;
-      font-weight: 700;
-      color: var(--ink-soft);
-      border: none;
-      background: none;
-      width: 100%;
-      text-align: left;
+      display: flex; align-items: center; gap: 10px; padding: 9px 10px;
+      border-radius: var(--radius); cursor: pointer; font-size: 0.9rem; font-weight: 700;
+      color: var(--ink-soft); border: none; background: none; width: 100%; text-align: left;
       transition: background .12s, color .12s;
     }
-
     .nav-item:hover { background: var(--bg2); color: var(--ink); }
     .nav-item.active { background: var(--ink); color: var(--bg); }
-
     .nav-item .icon { font-size: 1rem; flex-shrink: 0; }
-    .nav-item .badge {
-      margin-left: auto;
-      font-size: 0.72rem;
-      background: var(--border);
-      color: var(--ink-soft);
-      padding: 1px 7px;
-      border-radius: 999px;
-    }
+    .nav-item .badge { margin-left: auto; font-size: 0.72rem; background: var(--border); color: var(--ink-soft); padding: 1px 7px; border-radius: 999px; }
     .nav-item.active .badge { background: rgba(255,255,255,.2); color: rgba(255,255,255,.7); }
 
-    #sidebar-footer {
-      padding: 16px 20px;
-      border-top: 1.5px solid var(--border);
-    }
-
-    .stat-row {
-      display: flex;
-      justify-content: space-between;
-      font-size: 0.78rem;
-      color: var(--ink-soft);
-      padding: 3px 0;
-    }
+    #sidebar-footer { padding: 16px 20px; border-top: 1.5px solid var(--border); }
+    .stat-row { display: flex; justify-content: space-between; font-size: 0.78rem; color: var(--ink-soft); padding: 3px 0; }
     .stat-row strong { color: var(--ink); }
 
-    /* ── MAIN ───────────────────────────────────────────────── */
-    #main {
-      flex: 1;
-      display: flex;
-      flex-direction: column;
-      overflow: hidden;
-    }
+    #main { flex: 1; display: flex; flex-direction: column; overflow: hidden; }
 
-    /* ── TOPBAR ─────────────────────────────────────────────── */
     #topbar {
-      height: var(--topbar-h);
-      border-bottom: 2px solid var(--ink);
-      display: flex;
-      align-items: center;
-      padding: 0 24px;
-      gap: 12px;
-      flex-shrink: 0;
-      background: var(--bg);
+      height: var(--topbar-h); border-bottom: 2px solid var(--ink);
+      display: flex; align-items: center; padding: 0 24px; gap: 12px;
+      flex-shrink: 0; background: var(--bg);
     }
+    #topbar h1 { font-size: 1rem; font-weight: 700; flex: 1; }
 
-    #topbar h1 {
-      font-size: 1rem;
-      font-weight: 700;
-      flex: 1;
-    }
-
-    .search-wrap {
-      position: relative;
-      flex: 0 0 280px;
-    }
-
+    .search-wrap { position: relative; flex: 0 0 280px; }
     .search-wrap input {
-      width: 100%;
-      font-family: var(--font);
-      font-size: 0.88rem;
-      padding: 8px 12px 8px 34px;
-      border: 1.5px solid var(--border-strong);
-      border-radius: var(--radius);
-      background: var(--bg);
-      color: var(--ink);
-      outline: none;
+      width: 100%; font-family: var(--font); font-size: 0.88rem;
+      padding: 8px 12px 8px 34px; border: 1.5px solid var(--border-strong);
+      border-radius: var(--radius); background: var(--bg); color: var(--ink); outline: none;
     }
-
-    .search-wrap input:focus {
-      border-color: var(--ink);
-      box-shadow: 0 0 0 2px rgba(17,17,17,.08);
-    }
-
-    .search-icon {
-      position: absolute;
-      left: 10px;
-      top: 50%;
-      transform: translateY(-50%);
-      color: var(--ink-muted);
-      font-size: 0.9rem;
-      pointer-events: none;
-    }
+    .search-wrap input:focus { border-color: var(--ink); box-shadow: 0 0 0 2px rgba(17,17,17,.08); }
+    .search-icon { position: absolute; left: 10px; top: 50%; transform: translateY(-50%); color: var(--ink-muted); font-size: 0.9rem; pointer-events: none; }
 
     .topbar-actions { display: flex; gap: 8px; }
 
-    .btn-sm {
-      font-family: var(--font);
-      font-size: 0.82rem;
-      font-weight: 700;
-      padding: 7px 14px;
-      border-radius: var(--radius);
-      cursor: pointer;
-      border: 1.5px solid var(--ink);
-      white-space: nowrap;
-      transition: background .1s, color .1s;
-    }
-
+    .btn-sm { font-family: var(--font); font-size: 0.82rem; font-weight: 700; padding: 7px 14px; border-radius: var(--radius); cursor: pointer; border: 1.5px solid var(--ink); white-space: nowrap; transition: background .1s, color .1s; }
     .btn-sm-primary { background: var(--ink); color: var(--bg); }
     .btn-sm-primary:hover { background: #333; }
     .btn-sm-ghost { background: transparent; color: var(--ink); }
@@ -216,488 +105,149 @@
     .btn-sm-danger { background: transparent; color: var(--danger); border-color: var(--danger); }
     .btn-sm-danger:hover { background: var(--danger-bg); }
 
-    /* ── CONTENT AREA ───────────────────────────────────────── */
-    #content {
-      flex: 1;
-      overflow-y: auto;
-      padding: 24px;
-    }
-
+    #content { flex: 1; overflow-y: auto; padding: 24px; }
     .view { display: none; }
     .view.active { display: block; }
 
-    /* ── TABLE ──────────────────────────────────────────────── */
-    .table-wrap {
-      border: 1.5px solid var(--border);
-      border-radius: var(--radius-lg);
-      overflow: hidden;
-    }
+    .table-wrap { border: 1.5px solid var(--border); border-radius: var(--radius-lg); overflow: hidden; }
 
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      font-size: 0.88rem;
-    }
-
-    thead {
-      background: var(--bg2);
-      border-bottom: 1.5px solid var(--border-strong);
-    }
-
-    th {
-      padding: 10px 14px;
-      text-align: left;
-      font-size: 0.72rem;
-      font-weight: 700;
-      letter-spacing: .07em;
-      text-transform: uppercase;
-      color: var(--ink-soft);
-      white-space: nowrap;
-    }
-
-    th.sortable {
-      cursor: pointer;
-      user-select: none;
-    }
+    table { width: 100%; border-collapse: collapse; font-size: 0.88rem; }
+    thead { background: var(--bg2); border-bottom: 1.5px solid var(--border-strong); }
+    th { padding: 10px 14px; text-align: left; font-size: 0.72rem; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; color: var(--ink-soft); white-space: nowrap; }
+    th.sortable { cursor: pointer; user-select: none; }
     th.sortable:hover { color: var(--ink); }
     th.sort-asc::after { content: ' ↑'; }
     th.sort-desc::after { content: ' ↓'; }
 
-    tbody tr {
-      border-bottom: 1px solid var(--border);
-      transition: background .08s;
-    }
+    tbody tr { border-bottom: 1px solid var(--border); transition: background .08s; }
     tbody tr:last-child { border-bottom: none; }
     tbody tr:hover { background: var(--bg2); }
-    tbody tr.selected { background: #EEEEE8; }
 
-    td {
-      padding: 11px 14px;
-      vertical-align: middle;
-    }
+    td { padding: 11px 14px; vertical-align: middle; }
 
-    .td-thumb {
-      width: 40px;
-      height: 40px;
-      border-radius: 6px;
-      object-fit: cover;
-      border: 1px solid var(--border);
-      background: var(--bg2);
-    }
+    .td-thumb { width: 40px; height: 40px; border-radius: 6px; object-fit: cover; border: 1px solid var(--border); background: var(--bg2); }
+    .td-thumb-placeholder { width: 40px; height: 40px; border-radius: 6px; border: 1px solid var(--border); background: var(--bg2); display: flex; align-items: center; justify-content: center; font-size: 1.1rem; }
+    .td-name { font-weight: 700; max-width: 220px; }
 
-    .td-thumb-placeholder {
-      width: 40px;
-      height: 40px;
-      border-radius: 6px;
-      border: 1px solid var(--border);
-      background: var(--bg2);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 1.1rem;
-    }
+    .inline-edit { font-family: var(--font); font-size: 0.88rem; font-weight: 700; color: var(--ink); background: transparent; border: none; outline: none; width: 100%; padding: 0; }
+    .inline-edit:focus { background: #fff; border-bottom: 2px solid var(--ink); padding: 0 2px; }
 
-    .td-name {
-      font-weight: 700;
-      max-width: 220px;
-    }
-
-    .inline-edit {
-      font-family: var(--font);
-      font-size: 0.88rem;
-      font-weight: 700;
-      color: var(--ink);
-      background: transparent;
-      border: none;
-      outline: none;
-      width: 100%;
-      padding: 0;
-    }
-
-    .inline-edit:focus {
-      background: #fff;
-      border-bottom: 2px solid var(--ink);
-      padding: 0 2px;
-    }
-
-    .tag {
-      display: inline-block;
-      font-size: 0.72rem;
-      font-weight: 700;
-      padding: 2px 8px;
-      border-radius: 999px;
-      letter-spacing: .03em;
-    }
-
+    .tag { display: inline-block; font-size: 0.72rem; font-weight: 700; padding: 2px 8px; border-radius: 999px; letter-spacing: .03em; }
     .tag-neutral { background: var(--bg2); color: var(--ink-soft); border: 1px solid var(--border); }
     .tag-price { background: #EAF4EF; color: var(--success); border: 1px solid #B8DEC7; }
 
     td .actions { display: flex; gap: 6px; }
 
-    .icon-btn {
-      background: none;
-      border: none;
-      cursor: pointer;
-      font-size: 1rem;
-      padding: 4px;
-      border-radius: 4px;
-      opacity: .55;
-      transition: opacity .1s, background .1s;
-      line-height: 1;
-    }
+    .icon-btn { background: none; border: none; cursor: pointer; font-size: 1rem; padding: 4px; border-radius: 4px; opacity: .55; transition: opacity .1s, background .1s; line-height: 1; }
     .icon-btn:hover { opacity: 1; background: var(--bg2); }
     .icon-btn.danger:hover { opacity: 1; background: var(--danger-bg); }
 
-    /* ── EMPTY / LOADING ────────────────────────────────────── */
-    .empty-state {
-      text-align: center;
-      padding: 64px 24px;
-      color: var(--ink-soft);
-    }
+    .empty-state { text-align: center; padding: 64px 24px; color: var(--ink-soft); }
     .empty-state .big { font-size: 3rem; display: block; margin-bottom: 12px; }
 
-    .loading-state {
-      text-align: center;
-      padding: 48px;
-      color: var(--ink-soft);
-      font-size: 0.9rem;
-    }
-
-    .spinner {
-      display: inline-block;
-      width: 18px;
-      height: 18px;
-      border: 2px solid var(--border);
-      border-top-color: var(--ink);
-      border-radius: 50%;
-      animation: spin .65s linear infinite;
-      vertical-align: middle;
-      margin-right: 8px;
-    }
-
+    .loading-state { text-align: center; padding: 48px; color: var(--ink-soft); font-size: 0.9rem; }
+    .spinner { display: inline-block; width: 18px; height: 18px; border: 2px solid var(--border); border-top-color: var(--ink); border-radius: 50%; animation: spin .65s linear infinite; vertical-align: middle; margin-right: 8px; }
     @keyframes spin { to { transform: rotate(360deg); } }
 
-    /* ── FICHE PRODUIT (PANEL) ──────────────────────────────── */
-    #panel-overlay {
-      display: none;
-      position: fixed;
-      inset: 0;
-      background: rgba(0,0,0,.45);
-      z-index: 40;
-    }
+    /* PANEL */
+    #panel-overlay { display: none; position: fixed; inset: 0; background: rgba(0,0,0,.45); z-index: 40; }
     #panel-overlay.open { display: block; }
 
     #panel {
-      position: fixed;
-      top: 0;
-      right: 0;
-      bottom: 0;
-      width: 480px;
-      max-width: 100vw;
-      background: var(--bg);
-      border-left: 2px solid var(--ink);
-      z-index: 41;
-      display: flex;
-      flex-direction: column;
-      transform: translateX(100%);
-      transition: transform .25s cubic-bezier(.4,0,.2,1);
-      overflow: hidden;
+      position: fixed; top: 0; right: 0; bottom: 0; width: 520px; max-width: 100vw;
+      background: var(--bg); border-left: 2px solid var(--ink); z-index: 41;
+      display: flex; flex-direction: column; transform: translateX(100%);
+      transition: transform .25s cubic-bezier(.4,0,.2,1); overflow: hidden;
     }
-
     #panel.open { transform: translateX(0); }
 
-    #panel-header {
-      padding: 18px 20px 14px;
-      border-bottom: 1.5px solid var(--border);
-      display: flex;
-      align-items: flex-start;
-      gap: 14px;
-    }
-
-    #panel-photo {
-      width: 72px;
-      height: 72px;
-      border-radius: 10px;
-      object-fit: cover;
-      border: 1.5px solid var(--border);
-      flex-shrink: 0;
-      background: var(--bg2);
-    }
-
-    #panel-photo-placeholder {
-      width: 72px;
-      height: 72px;
-      border-radius: 10px;
-      border: 1.5px solid var(--border);
-      background: var(--bg2);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 2rem;
-      flex-shrink: 0;
-    }
-
+    #panel-header { padding: 18px 20px 14px; border-bottom: 1.5px solid var(--border); display: flex; align-items: flex-start; gap: 14px; }
+    #panel-photo { width: 72px; height: 72px; border-radius: 10px; object-fit: cover; border: 1.5px solid var(--border); flex-shrink: 0; background: var(--bg2); }
+    #panel-photo-placeholder { width: 72px; height: 72px; border-radius: 10px; border: 1.5px solid var(--border); background: var(--bg2); display: flex; align-items: center; justify-content: center; font-size: 2rem; flex-shrink: 0; }
     #panel-title-area { flex: 1; min-width: 0; }
+    #panel-name-input { font-family: var(--font); font-size: 1.1rem; font-weight: 700; color: var(--ink); background: transparent; border: none; outline: none; width: 100%; padding: 0; line-height: 1.3; }
+    #panel-name-input:focus { background: #fff; border-bottom: 2px solid var(--ink); padding: 0 4px; }
+    #panel-meta { font-size: 0.78rem; color: var(--ink-muted); margin-top: 4px; }
+    .panel-close { background: none; border: none; font-size: 1.4rem; cursor: pointer; color: var(--ink-soft); padding: 0; line-height: 1; flex-shrink: 0; }
 
-    #panel-name-input {
-      font-family: var(--font);
-      font-size: 1.1rem;
-      font-weight: 700;
-      color: var(--ink);
-      background: transparent;
-      border: none;
-      outline: none;
-      width: 100%;
-      padding: 0;
-      line-height: 1.3;
-    }
-    #panel-name-input:focus {
-      background: #fff;
-      border-bottom: 2px solid var(--ink);
-      padding: 0 4px;
-    }
+    #panel-body { flex: 1; overflow-y: auto; padding: 20px; }
 
-    #panel-meta {
-      font-size: 0.78rem;
-      color: var(--ink-muted);
-      margin-top: 4px;
-    }
-
-    .panel-close {
-      background: none;
-      border: none;
-      font-size: 1.4rem;
-      cursor: pointer;
-      color: var(--ink-soft);
-      padding: 0;
-      line-height: 1;
-      flex-shrink: 0;
-    }
-
-    #panel-body {
-      flex: 1;
-      overflow-y: auto;
-      padding: 20px;
-    }
-
-    .section-title {
-      font-size: 0.72rem;
-      font-weight: 700;
-      letter-spacing: .09em;
-      text-transform: uppercase;
-      color: var(--ink-soft);
-      margin-bottom: 10px;
-      margin-top: 22px;
-    }
-
+    .section-title { font-size: 0.72rem; font-weight: 700; letter-spacing: .09em; text-transform: uppercase; color: var(--ink-soft); margin-bottom: 10px; margin-top: 22px; }
     .section-title:first-child { margin-top: 0; }
 
-    /* Prix par magasin */
-    .price-table {
-      border: 1.5px solid var(--border);
-      border-radius: var(--radius);
-      overflow: hidden;
-      margin-bottom: 16px;
-    }
+    /* Entries table dans le panel */
+    .entries-table { border: 1.5px solid var(--border); border-radius: var(--radius); overflow: hidden; margin-bottom: 16px; }
 
-    .price-row {
+    .entry-edit-row {
       display: grid;
-      grid-template-columns: 1fr 100px 110px 36px;
+      grid-template-columns: 80px 60px 70px 1fr 28px;
       align-items: center;
-      padding: 9px 12px;
+      padding: 8px 12px;
       border-bottom: 1px solid var(--border);
       gap: 8px;
-      font-size: 0.85rem;
+      font-size: 0.83rem;
     }
-    .price-row:last-child { border-bottom: none; }
-    .price-row.header {
+    .entry-edit-row:last-child { border-bottom: none; }
+    .entry-edit-row.header {
       background: var(--bg2);
-      font-size: 0.7rem;
-      font-weight: 700;
-      letter-spacing: .06em;
-      text-transform: uppercase;
-      color: var(--ink-soft);
+      font-size: 0.68rem; font-weight: 700; letter-spacing: .06em;
+      text-transform: uppercase; color: var(--ink-soft);
+      padding: 7px 12px;
     }
 
-    .price-row input {
-      font-family: var(--font);
-      font-size: 0.83rem;
-      color: var(--ink);
-      background: transparent;
-      border: none;
-      outline: none;
-      width: 100%;
+    .entry-edit-row input, .entry-edit-row select {
+      font-family: var(--font); font-size: 0.82rem; color: var(--ink);
+      background: transparent; border: none; outline: none; width: 100%; padding: 2px 0;
     }
-    .price-row input:focus {
-      background: #fff;
-      border-bottom: 2px solid var(--ink);
+    .entry-edit-row input:focus, .entry-edit-row select:focus {
+      background: #fff; border-bottom: 1.5px solid var(--ink); padding: 2px 3px;
     }
 
-    .add-price-row {
-      display: grid;
-      grid-template-columns: 1fr 100px 110px auto;
-      gap: 8px;
-      align-items: center;
-      padding: 10px 0;
-    }
+    .entry-meta-line { font-size: 0.75rem; color: var(--ink-muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 
-    .add-price-row input, .add-price-row select {
-      font-family: var(--font);
-      font-size: 0.83rem;
-      padding: 7px 10px;
-      border: 1.5px solid var(--border-strong);
-      border-radius: var(--radius);
-      background: var(--bg);
-      color: var(--ink);
-      outline: none;
-      width: 100%;
-    }
-    .add-price-row input:focus, .add-price-row select:focus {
-      border-color: var(--ink);
-    }
+    /* Sessions view */
+    .session-card { border: 1.5px solid var(--border); border-radius: var(--radius-lg); margin-bottom: 16px; overflow: hidden; }
+    .session-card-header { display: flex; align-items: center; padding: 12px 16px; background: var(--bg2); border-bottom: 1.5px solid var(--border); gap: 12px; cursor: pointer; }
+    .session-card-header:hover { background: #EAEAE4; }
+    .session-card-title { font-weight: 700; font-size: 0.9rem; flex: 1; }
+    .session-card-meta { font-size: 0.78rem; color: var(--ink-soft); }
+    .session-card-body { padding: 0 16px; }
+    .session-card-body.collapsed { display: none; }
 
-    .add-price-row select { padding: 7px 8px; }
-
-    /* Historique des entrées */
-    .entry-row {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      padding: 9px 0;
-      border-bottom: 1px solid var(--border);
-      font-size: 0.84rem;
-    }
+    .entry-row { display: flex; align-items: center; gap: 10px; padding: 9px 0; border-bottom: 1px solid var(--border); font-size: 0.84rem; }
     .entry-row:last-child { border-bottom: none; }
-
     .entry-row-info { flex: 1; min-width: 0; }
     .entry-row-name { font-weight: 700; }
     .entry-row-meta { color: var(--ink-soft); font-size: 0.78rem; margin-top: 1px; }
     .entry-row-price { font-weight: 700; font-size: 0.9rem; flex-shrink: 0; }
 
-    #panel-footer {
-      padding: 14px 20px;
-      border-top: 1.5px solid var(--border);
-      display: flex;
-      gap: 8px;
-    }
+    #panel-footer { padding: 14px 20px; border-top: 1.5px solid var(--border); display: flex; gap: 8px; }
 
-    /* ── MODAL CONFIRM ──────────────────────────────────────── */
-    #confirm-overlay {
-      display: none;
-      position: fixed;
-      inset: 0;
-      background: rgba(0,0,0,.5);
-      z-index: 60;
-      align-items: center;
-      justify-content: center;
-    }
+    /* Confirm */
+    #confirm-overlay { display: none; position: fixed; inset: 0; background: rgba(0,0,0,.5); z-index: 60; align-items: center; justify-content: center; }
     #confirm-overlay.open { display: flex; }
-
-    #confirm-box {
-      background: var(--bg);
-      border: 2px solid var(--ink);
-      border-radius: var(--radius-lg);
-      padding: 28px 28px 22px;
-      max-width: 360px;
-      width: 90%;
-    }
-
+    #confirm-box { background: var(--bg); border: 2px solid var(--ink); border-radius: var(--radius-lg); padding: 28px 28px 22px; max-width: 360px; width: 90%; }
     #confirm-box h3 { font-size: 1rem; font-weight: 700; margin-bottom: 8px; }
     #confirm-box p { font-size: 0.88rem; color: var(--ink-soft); margin-bottom: 20px; line-height: 1.5; }
-
     .confirm-actions { display: flex; gap: 10px; justify-content: flex-end; }
 
-    /* ── TOAST ──────────────────────────────────────────────── */
-    #toast {
-      position: fixed;
-      bottom: 28px;
-      left: 50%;
-      transform: translateX(-50%) translateY(12px);
-      background: var(--ink);
-      color: var(--bg);
-      font-family: var(--font);
-      font-size: 0.85rem;
-      font-weight: 700;
-      padding: 10px 22px;
-      border-radius: 999px;
-      z-index: 80;
-      opacity: 0;
-      transition: opacity .2s, transform .2s;
-      pointer-events: none;
-      white-space: nowrap;
-    }
+    #toast { position: fixed; bottom: 28px; left: 50%; transform: translateX(-50%) translateY(12px); background: var(--ink); color: var(--bg); font-family: var(--font); font-size: 0.85rem; font-weight: 700; padding: 10px 22px; border-radius: 999px; z-index: 80; opacity: 0; transition: opacity .2s, transform .2s; pointer-events: none; white-space: nowrap; }
     #toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
 
-    /* ── SESSIONS VIEW ──────────────────────────────────────── */
-    .session-card {
-      border: 1.5px solid var(--border);
-      border-radius: var(--radius-lg);
-      margin-bottom: 16px;
-      overflow: hidden;
-    }
-
-    .session-card-header {
-      display: flex;
-      align-items: center;
-      padding: 12px 16px;
-      background: var(--bg2);
-      border-bottom: 1.5px solid var(--border);
-      gap: 12px;
-      cursor: pointer;
-    }
-
-    .session-card-header:hover { background: #EAEAE4; }
-
-    .session-card-title {
-      font-weight: 700;
-      font-size: 0.9rem;
-      flex: 1;
-    }
-
-    .session-card-meta {
-      font-size: 0.78rem;
-      color: var(--ink-soft);
-    }
-
-    .session-card-body { padding: 0 16px; }
-    .session-card-body.collapsed { display: none; }
-
-    /* ── PAGINATION ─────────────────────────────────────────── */
-    .pagination {
-      display: flex;
-      align-items: center;
-      gap: 6px;
-      justify-content: center;
-      padding: 16px 0 4px;
-    }
-
-    .page-btn {
-      font-family: var(--font);
-      font-size: 0.82rem;
-      font-weight: 700;
-      padding: 5px 11px;
-      border: 1.5px solid var(--border-strong);
-      border-radius: var(--radius);
-      cursor: pointer;
-      background: var(--bg);
-      color: var(--ink);
-    }
+    .pagination { display: flex; align-items: center; gap: 6px; justify-content: center; padding: 16px 0 4px; }
+    .page-btn { font-family: var(--font); font-size: 0.82rem; font-weight: 700; padding: 5px 11px; border: 1.5px solid var(--border-strong); border-radius: var(--radius); cursor: pointer; background: var(--bg); color: var(--ink); }
     .page-btn:hover { background: var(--bg2); }
     .page-btn.active { background: var(--ink); color: var(--bg); border-color: var(--ink); }
     .page-btn:disabled { opacity: .35; cursor: not-allowed; }
 
-    /* ── RESPONSIVE ─────────────────────────────────────────── */
-    @media (max-width: 768px) {
-      #sidebar { display: none; }
-      #panel { width: 100vw; }
-    }
+    @media (max-width: 768px) { #sidebar { display: none; } #panel { width: 100vw; } }
   </style>
 </head>
 <body>
 
 <div id="shell">
 
-  <!-- ── SIDEBAR ── -->
+  <!-- SIDEBAR -->
   <aside id="sidebar">
     <div id="sidebar-header">
       <div class="logo">🛒 Gestionnaire</div>
@@ -725,10 +275,8 @@
     </div>
   </aside>
 
-  <!-- ── MAIN ── -->
+  <!-- MAIN -->
   <main id="main">
-
-    <!-- TOPBAR -->
     <div id="topbar">
       <h1 id="view-title">Catalogue articles</h1>
       <div class="search-wrap">
@@ -736,14 +284,11 @@
         <input type="text" id="search-input" placeholder="Rechercher…" oninput="onSearch()" />
       </div>
       <div class="topbar-actions">
-        <button class="btn-sm btn-sm-primary" id="btn-export-top" onclick="exportXLSX()">⬇ XLSX</button>
+        <button class="btn-sm btn-sm-primary" onclick="exportXLSX()">⬇ XLSX</button>
       </div>
     </div>
 
-    <!-- CONTENT -->
     <div id="content">
-
-      <!-- ── VUE ARTICLES ── -->
       <div id="view-articles" class="view active">
         <div id="articles-container">
           <div class="loading-state"><span class="spinner"></span>Chargement…</div>
@@ -751,18 +296,16 @@
         <div id="articles-pagination" class="pagination"></div>
       </div>
 
-      <!-- ── VUE SESSIONS ── -->
       <div id="view-sessions" class="view">
         <div id="sessions-container">
           <div class="loading-state"><span class="spinner"></span>Chargement…</div>
         </div>
       </div>
-
     </div>
   </main>
 </div>
 
-<!-- ── PANEL FICHE PRODUIT ── -->
+<!-- PANEL FICHE PRODUIT -->
 <div id="panel-overlay" onclick="closePanel()"></div>
 <aside id="panel">
   <div id="panel-header">
@@ -775,48 +318,17 @@
     <button class="panel-close" onclick="closePanel()">×</button>
   </div>
   <div id="panel-body">
-    <!-- Prix par magasin -->
-    <div class="section-title">Prix par magasin</div>
-    <div class="price-table" id="price-table-wrap">
-      <div class="price-row header">
-        <span>Magasin</span><span>Prix (€)</span><span>Date</span><span></span>
-      </div>
-      <div id="price-rows"></div>
-    </div>
-
-    <!-- Formulaire ajout prix -->
-    <div class="add-price-row" id="add-price-form">
-      <select id="new-store">
-        <option value="">— Magasin —</option>
-        <option>Auchan</option>
-        <option>Leclerc</option>
-        <option>Carrefour</option>
-        <option>Intermarché</option>
-        <option>Lidl</option>
-        <option>Aldi</option>
-        <option>Monoprix</option>
-        <option>Casino</option>
-        <option>Biocoop</option>
-        <option>Marché</option>
-        <option value="__custom__">Autre…</option>
-      </select>
-      <input type="number" id="new-price" placeholder="Prix €" min="0" step="0.01" />
-      <input type="date" id="new-date" />
-      <button class="btn-sm btn-sm-primary" onclick="addPriceEntry()">+</button>
-    </div>
-
-    <!-- Entrées liées -->
-    <div class="section-title">Entrées de courses liées</div>
-    <div id="panel-entries-list"></div>
+    <div class="section-title">Historique des entrées de courses</div>
+    <div id="panel-entries-wrap"></div>
   </div>
   <div id="panel-footer">
-    <button class="btn-sm btn-sm-primary" style="flex:1" onclick="savePanelProduct()">💾 Enregistrer</button>
-    <button class="btn-sm btn-sm-ghost" onclick="closePanel()">Annuler</button>
+    <button class="btn-sm btn-sm-primary" style="flex:1" onclick="savePanelProduct()">💾 Enregistrer le nom</button>
+    <button class="btn-sm btn-sm-ghost" onclick="closePanel()">Fermer</button>
     <button class="btn-sm btn-sm-danger" onclick="confirmDeleteProduct()">🗑 Supprimer</button>
   </div>
 </aside>
 
-<!-- ── CONFIRM BOX ── -->
+<!-- CONFIRM BOX -->
 <div id="confirm-overlay">
   <div id="confirm-box">
     <h3 id="confirm-title">Confirmer</h3>
@@ -828,63 +340,55 @@
   </div>
 </div>
 
-<!-- ── TOAST ── -->
 <div id="toast"></div>
 
-<!-- SUPABASE -->
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
-<!-- SHEETJS (export xlsx côté client) -->
 <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
 
 <script>
-// ════════════════════════════════════════════════════════════
+// ═══════════════════════════════════════════════
 // CONFIG
-// ════════════════════════════════════════════════════════════
+// ═══════════════════════════════════════════════
 const SUPABASE_URL = 'https://gxzjcskrbnstywazqlsr.supabase.co';
 const SUPABASE_KEY = 'sb_publishable_w66QrGKKh7jkDAr3YiPn9Q_BwwxUepj';
-
 const { createClient } = supabase;
 const sb = createClient(SUPABASE_URL, SUPABASE_KEY);
 
-// ════════════════════════════════════════════════════════════
+// ═══════════════════════════════════════════════
 // STATE
-// ════════════════════════════════════════════════════════════
+// ═══════════════════════════════════════════════
 let allProducts  = [];
-let allEntries   = [];
+let allEntries   = [];   // source de vérité : table entries
 let allSessions  = [];
-let allPrices    = [];          // table product_prices (magasin + date)
 let currentView  = 'articles';
 let searchQuery  = '';
-let panelProduct = null;        // produit ouvert dans le panel
+let panelProduct = null;
 let sortCol      = 'name';
 let sortDir      = 'asc';
 const PAGE_SIZE  = 40;
 let currentPage  = 1;
 let confirmCallback = null;
 
-// ════════════════════════════════════════════════════════════
+// ═══════════════════════════════════════════════
 // INIT
-// ════════════════════════════════════════════════════════════
+// ═══════════════════════════════════════════════
 async function init() {
-  await Promise.all([
-    loadProducts(),
-    loadEntries(),
-    loadSessions(),
-    loadPrices()
-  ]);
+  await Promise.all([loadProducts(), loadEntries(), loadSessions()]);
   updateStats();
   renderArticles();
 }
 
-// ════════════════════════════════════════════════════════════
-// SUPABASE LOADERS
-// ════════════════════════════════════════════════════════════
+// ═══════════════════════════════════════════════
+// LOADERS — on lit uniquement les tables du schéma
+// ═══════════════════════════════════════════════
 async function loadProducts() {
   const { data, error } = await sb.from('products').select('*').order('name');
   if (!error) allProducts = data || [];
 }
 
 async function loadEntries() {
+  // Colonnes réelles : id, session_id, product_id, product_name, product_photo_url,
+  //                    price_eur, quantity, unit, note, added_at
   const { data, error } = await sb.from('entries').select('*').order('added_at', { ascending: false });
   if (!error) allEntries = data || [];
 }
@@ -894,16 +398,9 @@ async function loadSessions() {
   if (!error) allSessions = data || [];
 }
 
-async function loadPrices() {
-  // Table product_prices : id, product_id, store, price_eur, observed_at, created_at
-  // On crée la table si inexistante via upsert — mais on tente d'abord de la lire
-  const { data, error } = await sb.from('product_prices').select('*').order('observed_at', { ascending: false });
-  if (!error) allPrices = data || [];
-}
-
-// ════════════════════════════════════════════════════════════
+// ═══════════════════════════════════════════════
 // STATS
-// ════════════════════════════════════════════════════════════
+// ═══════════════════════════════════════════════
 function updateStats() {
   document.getElementById('stat-products').textContent  = allProducts.length;
   document.getElementById('stat-entries').textContent   = allEntries.length;
@@ -912,18 +409,16 @@ function updateStats() {
   document.getElementById('badge-sessions').textContent = allSessions.length;
 }
 
-// ════════════════════════════════════════════════════════════
+// ═══════════════════════════════════════════════
 // NAVIGATION
-// ════════════════════════════════════════════════════════════
+// ═══════════════════════════════════════════════
 function switchView(view) {
   currentView = view;
   document.querySelectorAll('.nav-item').forEach(b => b.classList.toggle('active', b.dataset.view === view));
   document.querySelectorAll('.view').forEach(v => v.classList.remove('active'));
   document.getElementById('view-' + view).classList.add('active');
-
   const titles = { articles: 'Catalogue articles', sessions: 'Sessions courses' };
   document.getElementById('view-title').textContent = titles[view] || view;
-
   if (view === 'articles') renderArticles();
   if (view === 'sessions') renderSessions();
 }
@@ -935,9 +430,25 @@ function onSearch() {
   if (currentView === 'sessions') renderSessions();
 }
 
-// ════════════════════════════════════════════════════════════
+// ═══════════════════════════════════════════════
+// HELPERS PRIX — lit entries, jamais product_prices
+// ═══════════════════════════════════════════════
+function latestEntryForProduct(productId) {
+  // entries déjà triées added_at desc
+  return allEntries.find(e => e.product_id === productId) || null;
+}
+
+function latestPriceLabel(productId) {
+  const e = latestEntryForProduct(productId);
+  if (!e) return '—';
+  const prix = fmtPrice(e.price_eur);
+  const qte  = parseFloat(e.quantity) !== 1 ? ` × ${e.quantity} ${e.unit}` : ` / ${e.unit}`;
+  return `${prix} €${qte}`;
+}
+
+// ═══════════════════════════════════════════════
 // VUE ARTICLES
-// ════════════════════════════════════════════════════════════
+// ═══════════════════════════════════════════════
 function filteredProducts() {
   let list = allProducts;
   if (searchQuery) list = list.filter(p => p.name.toLowerCase().includes(searchQuery));
@@ -949,7 +460,8 @@ function filteredProducts() {
       va = allEntries.filter(e => e.product_id === a.id).length;
       vb = allEntries.filter(e => e.product_id === b.id).length;
     } else if (sortCol === 'last_price') {
-      va = latestPrice(a.id); vb = latestPrice(b.id);
+      va = parseFloat(latestEntryForProduct(a.id)?.price_eur || 0);
+      vb = parseFloat(latestEntryForProduct(b.id)?.price_eur || 0);
     } else if (sortCol === 'created_at') {
       va = a.created_at || ''; vb = b.created_at || '';
     }
@@ -957,40 +469,16 @@ function filteredProducts() {
     if (va > vb) return sortDir === 'asc' ? 1 : -1;
     return 0;
   });
-
   return list;
 }
 
-function latestPrice(productId) {
-  // Cherche d'abord dans product_prices, sinon dans entries
-  const pp = allPrices.filter(p => p.product_id === productId);
-  if (pp.length) return parseFloat(pp[0].price_eur);
-  const ents = allEntries.filter(e => e.product_id === productId);
-  if (ents.length) return parseFloat(ents[0].price_eur);
-  return 0;
-}
-
-function latestPriceEntry(productId) {
-  const pp = allPrices.filter(p => p.product_id === productId);
-  if (pp.length) {
-    const p = pp[0];
-    return `${fmtPrice(p.price_eur)} € — ${p.store || '?'} (${fmtDate(p.observed_at)})`;
-  }
-  const ents = allEntries.filter(e => e.product_id === productId);
-  if (ents.length) {
-    const e = ents[0];
-    return `${fmtPrice(e.price_eur)} € (${fmtDate(e.added_at)})`;
-  }
-  return '—';
-}
-
 function renderArticles() {
-  const list   = filteredProducts();
-  const total  = list.length;
-  const pages  = Math.ceil(total / PAGE_SIZE) || 1;
-  currentPage  = Math.min(currentPage, pages);
-  const paged  = list.slice((currentPage - 1) * PAGE_SIZE, currentPage * PAGE_SIZE);
-  const cont   = document.getElementById('articles-container');
+  const list  = filteredProducts();
+  const total = list.length;
+  const pages = Math.ceil(total / PAGE_SIZE) || 1;
+  currentPage = Math.min(currentPage, pages);
+  const paged = list.slice((currentPage - 1) * PAGE_SIZE, currentPage * PAGE_SIZE);
+  const cont  = document.getElementById('articles-container');
 
   if (!paged.length) {
     cont.innerHTML = `<div class="empty-state"><span class="big">📦</span>${searchQuery ? 'Aucun résultat.' : 'Aucun article.'}</div>`;
@@ -1016,9 +504,7 @@ function renderArticles() {
             <th style="width:80px">Actions</th>
           </tr>
         </thead>
-        <tbody>
-          ${paged.map(p => productRow(p)).join('')}
-        </tbody>
+        <tbody>${paged.map(p => productRow(p)).join('')}</tbody>
       </table>
     </div>`;
 
@@ -1027,7 +513,7 @@ function renderArticles() {
 
 function productRow(p) {
   const entCount  = allEntries.filter(e => e.product_id === p.id).length;
-  const priceStr  = latestPriceEntry(p.id);
+  const priceStr  = latestPriceLabel(p.id);
   const addedDate = p.created_at ? fmtDate(p.created_at) : '—';
   const thumb     = p.photo_url
     ? `<img class="td-thumb" src="${escHtml(p.photo_url)}" alt="" loading="lazy" />`
@@ -1059,13 +545,12 @@ function setSort(col) {
   renderArticles();
 }
 
-// ════════════════════════════════════════════════════════════
+// ═══════════════════════════════════════════════
 // PAGINATION
-// ════════════════════════════════════════════════════════════
+// ═══════════════════════════════════════════════
 function renderPagination(pages, containerId) {
   const c = document.getElementById(containerId);
   if (pages <= 1) { c.innerHTML = ''; return; }
-
   let html = `<button class="page-btn" onclick="goPage(${currentPage-1})" ${currentPage===1?'disabled':''}>‹</button>`;
   for (let i = 1; i <= pages; i++) {
     if (pages > 7 && Math.abs(i - currentPage) > 2 && i !== 1 && i !== pages) {
@@ -1084,9 +569,9 @@ function goPage(p) {
   document.getElementById('content').scrollTo({ top: 0, behavior: 'smooth' });
 }
 
-// ════════════════════════════════════════════════════════════
+// ═══════════════════════════════════════════════
 // INLINE RENAME
-// ════════════════════════════════════════════════════════════
+// ═══════════════════════════════════════════════
 async function inlineRename(input, productId) {
   const newName = input.value.trim();
   if (!newName) { input.value = allProducts.find(p => p.id === productId)?.name || ''; return; }
@@ -1095,8 +580,6 @@ async function inlineRename(input, productId) {
 
   const { error } = await sb.from('products').update({ name: newName }).eq('id', productId);
   if (error) { showToast('Erreur lors du renommage.'); return; }
-
-  // Propager dans les entrées existantes
   await sb.from('entries').update({ product_name: newName }).eq('product_id', productId);
 
   prod.name = newName;
@@ -1104,14 +587,13 @@ async function inlineRename(input, productId) {
   showToast('✓ Renommé.');
 }
 
-// ════════════════════════════════════════════════════════════
-// PANEL FICHE PRODUIT
-// ════════════════════════════════════════════════════════════
+// ═══════════════════════════════════════════════
+// PANEL — édition inline des entrées (entries)
+// ═══════════════════════════════════════════════
 function openPanel(productId) {
   panelProduct = allProducts.find(p => p.id === productId);
   if (!panelProduct) return;
 
-  // Photo
   if (panelProduct.photo_url) {
     document.getElementById('panel-photo').src = panelProduct.photo_url;
     document.getElementById('panel-photo').style.display = 'block';
@@ -1127,12 +609,6 @@ function openPanel(productId) {
   document.getElementById('panel-meta').textContent =
     `${entCount} entrée${entCount !== 1 ? 's' : ''} · Ajouté le ${fmtDate(panelProduct.created_at)}`;
 
-  // Défaut date = aujourd'hui
-  document.getElementById('new-date').value = new Date().toISOString().split('T')[0];
-  document.getElementById('new-price').value = '';
-  document.getElementById('new-store').value = '';
-
-  renderPriceRows();
   renderPanelEntries();
 
   document.getElementById('panel-overlay').classList.add('open');
@@ -1145,94 +621,73 @@ function closePanel() {
   panelProduct = null;
 }
 
-function renderPriceRows() {
-  if (!panelProduct) return;
-  const prices = allPrices.filter(p => p.product_id === panelProduct.id)
-    .sort((a, b) => b.observed_at.localeCompare(a.observed_at));
-
-  const wrap = document.getElementById('price-rows');
-
-  if (!prices.length) {
-    wrap.innerHTML = `<div style="padding:12px;color:var(--ink-soft);font-size:.83rem">Aucun prix enregistré.</div>`;
-    return;
-  }
-
-  wrap.innerHTML = prices.map(pr => `
-    <div class="price-row" data-price-id="${pr.id}">
-      <input class="price-store-input" value="${escAttr(pr.store || '')}" placeholder="Magasin"
-        onblur="updatePriceField('${pr.id}','store',this.value)" />
-      <input type="number" class="price-val-input" value="${pr.price_eur}" step="0.01"
-        onblur="updatePriceField('${pr.id}','price_eur',parseFloat(this.value)||0)" />
-      <input type="date" class="price-date-input" value="${pr.observed_at?.split('T')[0] || ''}"
-        onchange="updatePriceField('${pr.id}','observed_at',this.value)" />
-      <button class="icon-btn danger" onclick="deletePrice('${pr.id}')">🗑</button>
-    </div>`).join('');
-}
-
-async function updatePriceField(priceId, field, value) {
-  const update = { [field]: value };
-  const { error } = await sb.from('product_prices').update(update).eq('id', priceId);
-  if (error) { showToast('Erreur de mise à jour.'); return; }
-  const idx = allPrices.findIndex(p => p.id === priceId);
-  if (idx >= 0) allPrices[idx][field] = value;
-}
-
-async function addPriceEntry() {
-  if (!panelProduct) return;
-  let store = document.getElementById('new-store').value;
-  const price = parseFloat(document.getElementById('new-price').value);
-  const date  = document.getElementById('new-date').value;
-
-  if (store === '__custom__') {
-    store = prompt('Nom du magasin :') || '';
-  }
-  if (!store) { showToast('⚠️ Indiquez le magasin.'); return; }
-  if (isNaN(price) || price < 0) { showToast('⚠️ Prix invalide.'); return; }
-  if (!date) { showToast('⚠️ Date manquante.'); return; }
-
-  const { data, error } = await sb.from('product_prices')
-    .insert({ product_id: panelProduct.id, store, price_eur: price, observed_at: date })
-    .select().single();
-
-  if (error) { showToast('Erreur : ' + error.message); return; }
-  allPrices.unshift(data);
-  renderPriceRows();
-  renderArticles();
-  document.getElementById('new-price').value = '';
-  document.getElementById('new-store').value = '';
-  showToast('✓ Prix ajouté.');
-}
-
-async function deletePrice(priceId) {
-  const { error } = await sb.from('product_prices').delete().eq('id', priceId);
-  if (error) { showToast('Erreur.'); return; }
-  allPrices = allPrices.filter(p => p.id !== priceId);
-  renderPriceRows();
-}
-
 function renderPanelEntries() {
   if (!panelProduct) return;
   const entries = allEntries.filter(e => e.product_id === panelProduct.id);
-  const list = document.getElementById('panel-entries-list');
+  const wrap = document.getElementById('panel-entries-wrap');
 
   if (!entries.length) {
-    list.innerHTML = `<div style="padding:10px 0;color:var(--ink-soft);font-size:.83rem">Aucune entrée de courses.</div>`;
+    wrap.innerHTML = `<div style="padding:14px 0;color:var(--ink-soft);font-size:.83rem">Aucune entrée de courses pour ce produit.</div>`;
     return;
   }
 
-  list.innerHTML = entries.map(e => {
-    const session = allSessions.find(s => s.id === e.session_id);
-    const lineTotal = (parseFloat(e.price_eur) * parseFloat(e.quantity)).toFixed(2).replace('.', ',');
-    return `
-      <div class="entry-row">
-        <div class="entry-row-info">
-          <div class="entry-row-name">${escHtml(session?.label || 'Session inconnue')}</div>
-          <div class="entry-row-meta">${e.quantity} ${escHtml(e.unit)} · ${fmtDateTime(e.added_at)}${e.note ? ` · ${escHtml(e.note)}` : ''}</div>
-        </div>
-        <div class="entry-row-price">${lineTotal} €</div>
-        <button class="icon-btn danger" title="Supprimer cette entrée" onclick="confirmDeleteEntry('${e.id}')">🗑</button>
-      </div>`;
-  }).join('');
+  const UNITS = ['unité','kg','g','L','mL','cl','pack','lot'];
+
+  wrap.innerHTML = `
+    <div class="entries-table">
+      <div class="entry-edit-row header">
+        <span>Prix (€)</span>
+        <span>Qté</span>
+        <span>Unité</span>
+        <span>Note / Session</span>
+        <span></span>
+      </div>
+      ${entries.map(e => {
+        const session = allSessions.find(s => s.id === e.session_id);
+        const dateStr = fmtDateTime(e.added_at);
+        const sessionLabel = escHtml(session?.label || dateStr);
+        const unitOpts = UNITS.map(u =>
+          `<option value="${u}" ${e.unit === u ? 'selected' : ''}>${u}</option>`
+        ).join('');
+        // Si l'unité n'est pas dans la liste prédéfinie, on l'ajoute
+        const extraOpt = UNITS.includes(e.unit) ? '' : `<option value="${escAttr(e.unit)}" selected>${escHtml(e.unit)}</option>`;
+
+        return `
+          <div class="entry-edit-row" data-entry-id="${e.id}">
+            <input type="number" step="0.01" min="0"
+              value="${parseFloat(e.price_eur).toFixed(2)}"
+              onblur="updateEntryField('${e.id}', 'price_eur', parseFloat(this.value) || 0)"
+              title="Prix unitaire (€)" />
+            <input type="number" step="0.001" min="0"
+              value="${parseFloat(e.quantity)}"
+              onblur="updateEntryField('${e.id}', 'quantity', parseFloat(this.value) || 1)"
+              title="Quantité" />
+            <select onchange="updateEntryField('${e.id}', 'unit', this.value)" title="Unité">
+              ${extraOpt}${unitOpts}
+            </select>
+            <div>
+              <input value="${escAttr(e.note || '')}" placeholder="Note…"
+                onblur="updateEntryField('${e.id}', 'note', this.value)"
+                title="Note" />
+              <div class="entry-meta-line">${sessionLabel} · ${dateStr}</div>
+            </div>
+            <button class="icon-btn danger" onclick="confirmDeleteEntry('${e.id}')">🗑</button>
+          </div>`;
+      }).join('')}
+    </div>`;
+}
+
+// Mise à jour d'un champ d'une entrée dans Supabase + état local
+async function updateEntryField(entryId, field, value) {
+  const entry = allEntries.find(e => e.id === entryId);
+  if (!entry || entry[field] == value) return;   // pas de changement
+
+  const { error } = await sb.from('entries').update({ [field]: value }).eq('id', entryId);
+  if (error) { showToast('Erreur : ' + error.message); return; }
+
+  entry[field] = value;
+  renderArticles();   // rafraîchit le tag prix dans le tableau
+  showToast('✓ Modifié.');
 }
 
 async function savePanelProduct() {
@@ -1249,7 +704,7 @@ async function savePanelProduct() {
   panelProduct.name = newName;
   allProducts.find(p => p.id === panelProduct.id).name = newName;
   renderArticles();
-  showToast('✓ Fiche enregistrée.');
+  showToast('✓ Nom enregistré.');
   closePanel();
 }
 
@@ -1264,14 +719,12 @@ function confirmDeleteProductById(productId, fromPanel = false) {
   const entCount = allEntries.filter(e => e.product_id === productId).length;
   showConfirm(
     'Supprimer l\'article',
-    `Supprimer "${prod.name}" supprimera aussi les ${entCount} entrée(s) liée(s). Cette action est irréversible.`,
+    `Supprimer "${prod.name}" supprimera aussi les ${entCount} entrée(s) liée(s). Action irréversible.`,
     async () => {
       await sb.from('entries').delete().eq('product_id', productId);
-      await sb.from('product_prices').delete().eq('product_id', productId);
       await sb.from('products').delete().eq('id', productId);
-      allEntries   = allEntries.filter(e => e.product_id !== productId);
-      allPrices    = allPrices.filter(p => p.product_id !== productId);
-      allProducts  = allProducts.filter(p => p.id !== productId);
+      allEntries  = allEntries.filter(e => e.product_id !== productId);
+      allProducts = allProducts.filter(p => p.id !== productId);
       updateStats();
       renderArticles();
       if (fromPanel) closePanel();
@@ -1297,9 +750,9 @@ function confirmDeleteEntry(entryId) {
   );
 }
 
-// ════════════════════════════════════════════════════════════
+// ═══════════════════════════════════════════════
 // VUE SESSIONS
-// ════════════════════════════════════════════════════════════
+// ═══════════════════════════════════════════════
 function renderSessions() {
   const cont = document.getElementById('sessions-container');
   let sessions = allSessions;
@@ -1319,17 +772,19 @@ function renderSessions() {
     const entries = allEntries.filter(e => e.session_id === s.id);
     const total   = entries.reduce((sum, e) => sum + parseFloat(e.price_eur) * parseFloat(e.quantity), 0);
     const date    = fmtDate(s.started_at);
-
     return `
       <div class="session-card">
         <div class="session-card-header" onclick="toggleSession('${s.id}')">
           <div class="session-card-title">${escHtml(s.label || date)}</div>
           <div class="session-card-meta">${entries.length} articles · ${fmtPrice(total)} €</div>
           <span style="margin-left:8px;color:var(--ink-muted)">▾</span>
-          <button class="icon-btn danger" style="margin-left:4px" title="Supprimer la session" onclick="event.stopPropagation();confirmDeleteSession('${s.id}')">🗑</button>
+          <button class="icon-btn danger" style="margin-left:4px" title="Supprimer la session"
+            onclick="event.stopPropagation();confirmDeleteSession('${s.id}')">🗑</button>
         </div>
         <div class="session-card-body collapsed" id="session-body-${s.id}">
-          ${entries.length ? entries.map(e => sessionEntryRow(e)).join('') : '<div style="padding:12px;color:var(--ink-soft);font-size:.83rem">Session vide.</div>'}
+          ${entries.length
+            ? entries.map(e => sessionEntryRow(e)).join('')
+            : '<div style="padding:12px;color:var(--ink-soft);font-size:.83rem">Session vide.</div>'}
         </div>
       </div>`;
   }).join('');
@@ -1372,44 +827,29 @@ function confirmDeleteSession(sessionId) {
   );
 }
 
-// ════════════════════════════════════════════════════════════
+// ═══════════════════════════════════════════════
 // EXPORT XLSX
-// ════════════════════════════════════════════════════════════
+// ═══════════════════════════════════════════════
 function exportXLSX() {
   const wb = XLSX.utils.book_new();
 
-  // Feuille 1 : Catalogue produits
+  // Catalogue produits
   const prodRows = allProducts.map(p => {
-    const entries = allEntries.filter(e => e.product_id === p.id);
-    const prices  = allPrices.filter(pr => pr.product_id === p.id);
-    const lastPrice = prices.length ? prices[0].price_eur : (entries.length ? entries[0].price_eur : '');
-    const lastStore = prices.length ? prices[0].store : '';
-    const lastDate  = prices.length ? prices[0].observed_at?.split('T')[0] : '';
+    const ents    = allEntries.filter(e => e.product_id === p.id);
+    const last    = ents[0];
     return {
       'Nom': p.name,
-      'Dernier prix (€)': lastPrice,
-      'Magasin': lastStore,
-      'Date observation': lastDate,
-      'Nombre d\'entrées': entries.length,
+      'Dernier prix (€)': last ? last.price_eur : '',
+      'Dernière quantité': last ? last.quantity : '',
+      'Unité': last ? last.unit : '',
+      'Nombre d\'entrées': ents.length,
       'Photo URL': p.photo_url || '',
       'Créé le': p.created_at?.split('T')[0] || '',
     };
   });
   XLSX.utils.book_append_sheet(wb, XLSX.utils.json_to_sheet(prodRows), 'Catalogue');
 
-  // Feuille 2 : Historique prix
-  const priceRows = allPrices.map(pr => {
-    const prod = allProducts.find(p => p.id === pr.product_id);
-    return {
-      'Produit': prod?.name || pr.product_id,
-      'Magasin': pr.store || '',
-      'Prix (€)': pr.price_eur,
-      'Date observation': pr.observed_at?.split('T')[0] || '',
-    };
-  });
-  XLSX.utils.book_append_sheet(wb, XLSX.utils.json_to_sheet(priceRows.length ? priceRows : [{}]), 'Prix par magasin');
-
-  // Feuille 3 : Entrées de courses
+  // Entrées
   const entryRows = allEntries.map(e => {
     const session = allSessions.find(s => s.id === e.session_id);
     return {
@@ -1426,14 +866,14 @@ function exportXLSX() {
   });
   XLSX.utils.book_append_sheet(wb, XLSX.utils.json_to_sheet(entryRows.length ? entryRows : [{}]), 'Entrées');
 
-  // Feuille 4 : Sessions
+  // Sessions
   const sessRows = allSessions.map(s => {
-    const entries = allEntries.filter(e => e.session_id === s.id);
-    const total   = entries.reduce((sum, e) => sum + parseFloat(e.price_eur) * parseFloat(e.quantity), 0);
+    const ents  = allEntries.filter(e => e.session_id === s.id);
+    const total = ents.reduce((sum, e) => sum + parseFloat(e.price_eur) * parseFloat(e.quantity), 0);
     return {
       'Label': s.label || '',
       'Date': s.started_at?.split('T')[0] || '',
-      'Articles': entries.length,
+      'Articles': ents.length,
       'Total (€)': +total.toFixed(2),
     };
   });
@@ -1444,33 +884,25 @@ function exportXLSX() {
   showToast('✓ Export téléchargé.');
 }
 
-// ════════════════════════════════════════════════════════════
-// CONFIRM DIALOG
-// ════════════════════════════════════════════════════════════
+// ═══════════════════════════════════════════════
+// CONFIRM
+// ═══════════════════════════════════════════════
 function showConfirm(title, msg, onOk) {
   document.getElementById('confirm-title').textContent = title;
   document.getElementById('confirm-msg').textContent   = msg;
   confirmCallback = onOk;
   document.getElementById('confirm-overlay').classList.add('open');
 }
-
 function closeConfirm() {
   document.getElementById('confirm-overlay').classList.remove('open');
   confirmCallback = null;
 }
+document.getElementById('confirm-ok').onclick = async () => { closeConfirm(); if (confirmCallback) await confirmCallback(); };
+document.getElementById('confirm-overlay').addEventListener('click', e => { if (e.target === document.getElementById('confirm-overlay')) closeConfirm(); });
 
-document.getElementById('confirm-ok').onclick = async () => {
-  closeConfirm();
-  if (confirmCallback) await confirmCallback();
-};
-
-document.getElementById('confirm-overlay').addEventListener('click', e => {
-  if (e.target === document.getElementById('confirm-overlay')) closeConfirm();
-});
-
-// ════════════════════════════════════════════════════════════
+// ═══════════════════════════════════════════════
 // TOAST
-// ════════════════════════════════════════════════════════════
+// ═══════════════════════════════════════════════
 let toastTimer;
 function showToast(msg, ms = 2600) {
   const t = document.getElementById('toast');
@@ -1480,31 +912,16 @@ function showToast(msg, ms = 2600) {
   toastTimer = setTimeout(() => t.classList.remove('show'), ms);
 }
 
-// ════════════════════════════════════════════════════════════
+// ═══════════════════════════════════════════════
 // UTILS
-// ════════════════════════════════════════════════════════════
-function escHtml(s) {
-  return String(s || '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
-}
+// ═══════════════════════════════════════════════
+function escHtml(s) { return String(s || '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
 function escAttr(s) { return String(s || '').replace(/"/g,'&quot;'); }
+function fmtDate(d) { if (!d) return '—'; return new Date(d).toLocaleDateString('fr-FR', { day: 'numeric', month: 'short', year: 'numeric' }); }
+function fmtDateTime(d) { if (!d) return '—'; return new Date(d).toLocaleString('fr-FR', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' }); }
+function fmtPrice(v) { return parseFloat(v || 0).toFixed(2).replace('.', ','); }
 
-function fmtDate(d) {
-  if (!d) return '—';
-  return new Date(d).toLocaleDateString('fr-FR', { day: 'numeric', month: 'short', year: 'numeric' });
-}
-
-function fmtDateTime(d) {
-  if (!d) return '—';
-  return new Date(d).toLocaleString('fr-FR', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' });
-}
-
-function fmtPrice(v) {
-  return parseFloat(v || 0).toFixed(2).replace('.', ',');
-}
-
-// ════════════════════════════════════════════════════════════
 // BOOT
-// ════════════════════════════════════════════════════════════
 init();
 </script>
 </body>
